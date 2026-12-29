@@ -16,7 +16,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/hyperbidsdk-packages/HyperbidToolsMCSDK_SPM.git", from: "4.3.0"),
+        .package(url: "https://github.com/hyperbidsdk-packages/HyperbidToolsMCSDK_SPM.git", from: "4.3.1"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.13.0")
     ],
     targets: [
@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HyperbidToolsMCAdmobAdapterBinary",
-            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.3.0/overseas/sdks/MCSDKAdmobAdapter-1313.0.1.zip",
-            checksum: "c28e8cfc8a68826e64015a1b7cec1c3c145eb703d266f870c166887b15d76359"
+            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.3.1/overseas/sdks/MCSDKAdmobAdapter-1313.0.2.zip",
+            checksum: "14c7d10c9f55d8c6a48fa913b369243bbc6e7d9e002e4998d23d55640a9aef9c"
         )
     ]
 )
